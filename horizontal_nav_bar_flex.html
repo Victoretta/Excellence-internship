@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            background-color: #333333;
+            border: 1px solid #e7e7e7;
+            justify-content: right;/*important for positioning of content whe using flex*/
+        }
+        li a{
+            display: block;
+            text-decoration: none;
+            color: white;
+            padding: 14px 16px;
+        }
+        li a.active{
+            background-color: #04AA6D;
+        }
+        ul li a:hover:not(.active) {
+  background-color: #f1f1f1;
+  color: #333333;
+}
+ul li{
+    border-right: 1px solid #bbbbbb;
+}
+ul li a:last-child{
+    border-right: none;
+}
+    </style>
+</head>
+<body>
+    <ul>
+        <li><a class="active" href="#">Home</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="#">Contacts</a></li>
+        <li><a href="#">Aboout</a></li>
+    </ul>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JavaScript Functions</h1>
+    
+    <p>You can call functions from events.</p>
+    
+    <button onclick="showHello()">Click Me</button>
+    
+    <p id="demo"></p>
+    
+    <script>
+        function sayHello() {
+            return "Hello World";
+        }
+
+        function showHello() {
+            document.getElementById("demo").innerHTML = sayHello();
+        }
+    
+        function add(a,b) {
+            return a+b;
+            
+        }
+        let sum1=add(2,3)
+        let sum2=add(2,4)
+        let sum3=add(2,5)
+        console.log(sum1)
+        console.log(sum2)
+        console.log(sum3)
+
+        function toCelsius(fahrenhit) {
+            return (5/9)*(fahrenhit-32);
+            
+        }
+        let text ="the temperature is "+ toCelsius(77) +" celsius ";
+        console.log(text);
+
+        function fullname(fname,lname) {
+            return fname +" "+lname;
+        }
+        function myfunc(x,y=0) {
+            return x*y;
+            
+        }
+        function multiply(a, b) {
+                let x = a * b;
+            }
+
+        function agecheck(age) {
+            if (age<18) {
+                return "too young"
+                
+            } 
+            
+            return "access granted"
+                
+            
+            
+        }
+        function finmax() {
+            let max=-Infinity;
+            for (let i = 0; i < arguments.length; i++) {
+                if (arguments[i]>max) {
+                    max= arguments[i];
+                    
+                }
+                
+            }
+            return max
+            
+        }
+        function summAll() {
+            let sum=0
+            for (let i = 0; i < arguments.length; i++) {
+
+                sum += arguments[i];
+                
+            }
+            return sum;
+        }
+
+//         Function Rest Parameter
+// The rest parameter(...) allows a function to treat an indefinite number of arguments as an array:
+        function sum(...args) {
+            let sum=0;
+            for (let arg of args) sum+=arg;
+            return sum;
+                
+            
+            
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="car"></p>
+    <h1>JavaScript String Methods</h1>
+    <p>Convert string to upper case:</p>
+    
+    <button onclick="myFunction()">Try it</button>
+    
+    <p id="demo">Hello World!</p>
+
+    <script>
+//         let x = 7;
+//             let y = 12;
+//             let sum = x + y;
+//             let ans = sum * 5;
+
+//             console.log("the sum of x and y is : ", sum);
+//             console.log("the multiple of sum and 5 is : ", ans);
+
+//             console.table(["dog","cat","goat","pig","hen","bird"]);
+// let internal=50;
+// let external=0;
+// if (internal>=50 && external>=30){
+//     console.log("passed");
+// }
+// else{
+//     console.log("failed");
+// }
+
+//     let age = 16;
+//     let liecene=false
+//     let foriegner=true
+//     let country = "indi";
+//     let text = "You can Not drive!";
+
+//     if (country == "india" && age >= 16 || age >= 16 && foriegner && liecene) {
+//         text = "You can drive!";
+//         window.alert(text);
+//     }
+
+//     else{
+//         window.alert(text)
+//     }
+  
+//     // const cars= ["BMW","VOLVO","SAAB","FORD","FIAT","AUDI"];
+//     let txt=""
+    // for (let i = 0; i < cars.length; i++) {
+    //      txt+=cars[i] + "<br>";   
+        
+    // }
+// for (let i = 0; i<13; i++) {
+//     for (let j = 0; j < 13; j++) {
+//          let mul= i*j;
+//          txt = txt + " " + i + "x" + j + "=" + mul + "<br>";
+         
+        
+//     }
+//     txt=txt+ "<br>"
+//     }
+// let i=0;
+// // while (i <10) {
+// //     txt = txt + "the number is: " + i + "<br>";
+// //     i++;    
+// // }
+
+// do {
+//    txt = txt + "the number is: " + i + "<br>"; 
+//    i++;
+// } while (i<10);
+    let txt="";
+    // for (let i = 0; i < 10; i++) {
+    //     if (i===5) {
+    //         continue;
+            
+    //     }
+    //     txt=txt+"this number is: "+ i + "<br>";
+    // }
+    // loop1: for (let i = 0; i < 10; i++) {
+    //     loop2: for (let i = 0; i < 10; i++) {
+    //        if (i===9) {
+    //         break loop2
+            
+    //        }
+    //        txt+=i+"<br>" 
+    //     }
+    //     txt+="<br>"
+        
+        
+    // }
+    // let age = 16
+
+    // if (age>=18) {
+    //     txt="adult";
+    // }
+    // else{
+    //     txt=`"minor"`
+    // }
+    // let x="abcdefghijklmnopqrstuvwxyz";
+    // let y=x.length;
+    // console.log(y);
+//  let firstname= "john"
+//  let lastname="doe"
+//  txt+=`welcome ${firstname}, ${lastname}!`;
+// let header="template strings";
+// let tags = ["template strings","javascripts","es6"];
+// let html= `<h2>${header}</h2>
+// <ul>`;
+
+// for (const x of tags) {
+//      html += `<li>${x}</li>`;
+    
+// }
+// html+=`</ul>`;
+//     let text1 = "Hello";
+//     let text2 = "World!";
+//     let text3 = text1.concat(" ", text2);
+    function myFunction() {
+        let text = document.getElementById("demo").innerHTML;
+        if (text === text.toLowerCase()) {
+            document.getElementById("demo").innerHTML =
+            text.toUpperCase();
+        }
+        else {
+            document.getElementById("demo").innerHTML =
+                text.toLowerCase();
+        }
+    }
+    document.getElementById("car").innerHTML ="good job victor";
+    </script>
+</body>
+</html>

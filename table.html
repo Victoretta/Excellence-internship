@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seminar Schedule</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        background-color: #f5f5f5;
+      }
+      table {
+        border-collapse: collapse;
+        background-color: white;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      th,
+      td {
+        border: 1px solid #333;
+        padding: 12px;
+        text-align: center;
+      }
+      th {
+        background-color: #e8e8e8;
+        font-weight: bold;
+      }
+      .begin {
+        background-color: #ffeb99;
+      }
+      .end {
+        background-color: #c5c2f0;
+      }
+      .topic-xml {
+        background-color: #ffeb99;
+      }
+      .topic-xpath {
+        background-color: #c5c2f0;
+      }
+      .topic-xsl {
+        background-color: #a4de6c;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Seminar</h2>
+    <table>
+      <thead>
+        <tr>
+          <th rowspan="2">Day</th>
+          <th colspan="2">Schedule</th>
+          <th rowspan="2">Topic</th>
+        </tr>
+        <tr>
+          <th>Begin</th>
+          <th>End</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="2">Monday</td>
+          <td class="begin">8:00 a.m.</td>
+          <td class="end">5:00 p.m.</td>
+          <td class="topic-xml">
+            Introduction to XML<br />Validity: DTD and Relax NG
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2"></td>
+        </tr>
+        <tr>
+          <td rowspan="3">Tuesday</td>
+          <td class="begin">8:00 a.m.</td>
+          <td>11:00 a.m.</td>
+          <td class="topic-xpath">XPath</td>
+        </tr>
+        <tr>
+          <td>11:00 a.m.</td>
+          <td>2:00 p.m.</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td class="begin">2:00 p.m.</td>
+          <td class="end">5:00 p.m.</td>
+          <td class="topic-xsl">XSL Transformations</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td class="begin">8:00 a.m.</td>
+          <td class="end">12:00 p.m.</td>
+          <td class="topic-xsl">XSL Formatting Objects</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>
