@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script> 
+        // Create an Object:
+        const car={
+            type:"fiat",
+            model:"500",
+            color:"white"
+        }
+        // Create an Object called person
+        const person={
+            fname:"john",
+            lname:"deo",
+            age:22,
+            eyecolor:"blue"
+        }
+        document.getElementById("demo").innerHTML=person.fname +" " +person.lname + " you are " + person.age + " years old";
+
+        //You can also create an empty object, and add the properties later:
+        
+        const person2 ={};
+        // add properties
+
+        person2.fname="john";
+        person2.lname="wick";
+        person2.age=22;
+        person2.eyecolor="green"
+
+        //document.getElementById("demo").innerHTML = person2.fname + " " + person2.lname + " you are " + person2.age + " years old and you have "+ person2.eyecolor;
+
+        //Create a new JavaScript object using new Object():
+
+        const student = new Object({
+            stuid:1,
+            studname:"john wick",
+            studdept:"btech"
+        });
+
+    </script>
+    
+
+</body>
+</html>
