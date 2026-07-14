@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+        }
+        /* header */
+        header{
+            padding: 60px;
+            text-align: center;
+            background: #1abc9c;
+        }
+        /* top nav bar */
+        .navbar{
+            display: flex;
+            background-color: #333333;
+        }
+        /* nav bar links */
+        .navbar a{
+            text-decoration: none;
+            color:white;
+            padding: 14px 20px;
+            text-align: center;
+        }
+        /* Change color on hover */
+        .navbar a:hover{
+            background-color: #f1f1f1;
+            color: #333333;
+        }
+        /* Column container */
+        .container{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        /* Sidebar/left column */
+        .side{
+            flex: 30%;
+            background-color: #f1f1f1;
+            padding: 20px;
+        }
+        /* Main column */
+        .main{
+            flex: 70%;
+            background-color: white;
+            padding: 20px;
+        }
+        .fakeimg{
+            background-color: #aaa;
+            width: 100%;
+            padding: 20px;
+        }
+        /* Footer */
+        footer{
+            background-color: #ddd;
+            text-align: center;
+            padding: 20px;
+        }
+        /* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
+        @media screen and (max-width:700px) {
+            .container , .navbar{
+                flex-direction: column;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <!--note-->
+    <div style="background-color: yellow; padding: 5px; text-align: center;">
+        <h4>
+            resize the browser window to see the responsive effect
+        </h4>
+    </div>
+    <!-- header -->
+    <header>
+        <h1>My website</h1>
+        <p>with a <b>flexible</b>layout</p>
+
+    </header>
+    <!-- navigation bar -->
+     <div class="navbar">
+        <a href="">link</a>
+        <a href="">link</a>
+        <a href="">link</a>
+        <a href="">link</a>
+     </div>
+     <!-- content container -->
+      <div class="container">
+        <div class="side">
+            <h2>
+                About Me
+            </h2>
+            <h5>
+                Photo of me 
+            </h5>
+            <div class="fakeimg" style="height: 200px;">image</div>
+            <p>Some text about me in culpa qui officia deserunt mollit amin..</p>
+            <h3>More text</h3>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+            <div class="fakeimg" style="height: 60px;">image</div>
+            <div class="fakeimg" style="height: 60px;">image</div>
+            <div class="fakeimg" style="height: 60px;">image</div>
+        </div>
+        <div class="main">
+            <h2>TITLE HEADING</h2>
+            <h5>Title discribtion, jun 30 2026</h5>
+            <div class="fakeimg" style="height: 200px;">image</div>
+            <p>Some text..</p>
+            <p>Sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor
+                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+            <br>
+            <h2>TITLE HEADING</h2>
+            <h5>Title description, Sep 2, 2025</h5>
+            <div class="fakeimg" style="height:200px;">Image</div>
+            <p>Some text..</p>
+            <p>Sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor
+                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+        </div>
+      </div>
+      <!-- footer -->
+       <footer>
+        <h2>
+            footer area
+        </h2>
+       </footer>
+</body>
+</html>

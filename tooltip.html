@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Tooltip container */
+        .tooltip{
+            position: relative;
+            display: inline-block;
+            border-bottom: 1px dotted black; /* Add dots under the hoverable text */
+            cursor: pointer;
+        }
+        /* Tooltip text */
+        .tooltiptext{
+            visibility: hidden;/*Hidden by default */
+            width: 130px;
+            background-color: black;
+            color: white;
+            padding: 5px 0;
+            text-align: center;
+            border-radius: 6px;
+            position: absolute;
+            z-index: 1;/* Ensure tooltip is displayed above content */
+
+        }
+        /* Show the tooltip text on hover */
+        .tooltip:hover .tooltiptext{
+            visibility: visible;
+        }
+        .tooltip1{
+             position: relative;
+  display: inline-block;
+  border-bottom: 1px dotted black;
+  cursor: pointer;
+
+        }
+        .tooltiptext1{
+            visibility: hidden;
+  width: 120px;
+  background-color: black;
+  color: #ffffff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 0;
+  position: absolute;
+  z-index: 1;
+  bottom: 150%;
+  left: 50%;
+  margin-left: -60px;
+        }
+        .tooltiptext1::after{
+             content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: black transparent transparent transparent;
+        }
+        .tooltip1:hover .tooltiptext1{
+            visibility: visible;
+        }
+    </style>
+</head>
+<body style="text-align:center;">
+    <div class="tooltip">Hover over me
+        <span class="tooltiptext">Some tooltip text</span>
+    </div>
+    <h2>Top-aligned Tooltip with Bottom Arrow</h2>
+    
+    <div class="tooltip1">Hover over me
+        <span class="tooltiptext1">Tooltip text</span>
+    </div>
+</body>
+</html>

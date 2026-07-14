@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function validateForm(){
+            let fname = document.forms['myForm']['fname'].value;
+            let lname = document.forms['myForm']['lname'].value;
+            if(fname=="" || lname==""){
+                alert("first name and last name must be filled out ");
+                return false;
+            }
+                }
+    </script>
+</head>
+<body>
+    <h2>JavaScript Validation</h2>
+    <form action="#" method="post" name="myForm" onsubmit="return validateForm()">
+        <label for="fname">First Name:</label>
+        <input type="text" id="fname" name="fname">
+        <br><br>
+        <label for="lname">Last Name:</label>
+        <input type="text" id="lname" name="lname">
+        <br><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

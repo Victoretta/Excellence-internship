@@ -18,10 +18,10 @@
         const person={
             fname:"john",
             lname:"deo",
-            age:22,
+           // age:22,
             eyecolor:"blue"
         }
-        document.getElementById("demo").innerHTML=person.fname +" " +person.lname + " you are " + person.age + " years old";
+        //document.getElementById("demo").innerHTML=person.fname +" " +person.lname + " you are " + person.age + " years old";
 
         //You can also create an empty object, and add the properties later:
         
@@ -30,7 +30,7 @@
 
         person2.fname="john";
         person2.lname="wick";
-        person2.age=22;
+       // person2.age=22;
         person2.eyecolor="green"
 
         //document.getElementById("demo").innerHTML = person2.fname + " " + person2.lname + " you are " + person2.age + " years old and you have "+ person2.eyecolor;
@@ -42,7 +42,41 @@
             studname:"john wick",
             studdept:"btech"
         });
+    let result = ("stuid" in student)
+    //nested object
+    
+    myObj = {
+            name: "John",
+            //age: 30,
+            myCars: {
+                car1: "Ford",
+                car2: "BMW",
+                car3: "Fiat"
+            }
+        }
+       // Constructor Function for Person objects
+       function Person(first, last, age, eye) {
+        this.firstname=first;
+        this.lastname=last;
+        this.age=age;
+        this.eyecolor=eye;
+        //setting english as a defualt value for nationality 
+        this.nationality = "English";
+        //A constructor function can also have methods:
+        this.fullName = function() {
+            return this.firstname + " " + this.lastname;
+            
+        };
 
+        
+       } 
+       // Create a Person object
+       //Now we can use new Person() to create many new Person objects:
+       const myfather= new Person("john","deo",50,"blue");
+       const myMother = new Person("Sally", "Rally", 48, "green");
+        const mySister = new Person("Anna", "Rally", 18, "green");
+       // Display age
+       document.getElementById("demo").innerHTML="My father is " + myfather.fullName();
     </script>
     
 
